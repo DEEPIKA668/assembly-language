@@ -1,0 +1,9 @@
+# Assembler debug file for MCU 8051 IDE v1.4.9
+# Used assembler: MCU 8051 IDE
+# Date: 03/28/2026
+CF53D1759D670612547F00494C25B189 "ADD.asm" 
+0 2 0 116 80
+0 3 2 117 240 112
+0 4 5 37 240
+0 5 7 245 48
+0 6 9 128 254
